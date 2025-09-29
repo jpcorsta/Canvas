@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fingerpaint</title>
+    <script type="text/javascript" src="fingerpaint.js"></script>
+    <link type="text/css" rel="stylesheet" href="fingerpaint.css"/>
+
+</head>
+<body>
+    <canvas id="myCanvas"></canvas>
+    <div id="saveArea">
+        <img id="canvasImg" />
+        <h2>Right Click to Save...</h2>
+        <button id="btnBack">Back</button>
+    </div>
+    <div id="tools">
+        <table>
+        <tr>
+        <td><label for="colorChange">Color: </label><input type="color" id="colorChange"/></td>
+        <td><label for=lineWidth" min="1" max="10" step="1"/></td>
+        <td><button id=btnSave</td>
+        </td>    
+        </tr>    
+        </table>
+    </div>
+</body>
+</html>
