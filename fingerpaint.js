@@ -26,7 +26,7 @@ document.getElementById('colorChange').addEventListener('change', function(){
     context.strokeStyle = document.getElementById('colorChange').value;
     }, false);
 
-//Save Button
+//Save
 document.getElementById('btnSave').addEventListener('click', function(){
             document.getElementById('myCanvas').style.display = "none";
             document.getElementById('saveArea').style.display = "block";
@@ -50,4 +50,25 @@ document.getElementById('btnSave').addEventListener('click', function(){
     context.strokeStyle = "#000";
     context.lineJoin = "round";
     context.lineWidth = 5;
+
+    //Hide Save Area
+    document.getElementById('saveArea').style.display = "none";
+}
+
+function handleMouseMove(e)
+{
+    console.log(e.clientX);
+    console.log(e.clientY);
+    if(drawing)
+    {
+
+        context.lineTo(e.clientX, e.clientY);
+        context.closePath();
+        context.stroke();
+        context.moveTo(e.clientX, e.clientY);
+    } else 
+    {
+        context.moveTo(e.clientX, e.clientY);
+    }
+
 }
